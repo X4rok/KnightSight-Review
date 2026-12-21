@@ -6,7 +6,7 @@
 
 Review and analyze as many chess games as you want — fast, private, and powered directly in your browser by **Stockfish 19**.
 
-[[https://img.shields.io/badge/Live_App-Open_KnightSight-5d9948?style=for-the-badge]](https://chessanalyzer-nine.vercel.app)
+
 [[https://img.shields.io/badge/Engine-Stockfish_19_WASM-2b6cb0?style=for-the-badge]](https://stockfishchess.org/)
 [[https://img.shields.io/badge/Terms-Custom_Notice-6b7280?style=for-the-badge]](LICENSE)
 
