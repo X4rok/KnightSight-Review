@@ -13,6 +13,7 @@ Review and analyze as many chess games as you want — fast, private, and powere
 [**Live Website**](https://chessanalyzer-nine.vercel.app) · [**Features**](#-feature-tour) · [**Screenshots**](#-screenshots) · [**Engine Settings**](#-stockfish-19-engine) · [**Privacy**](#-privacy) · [**FAQ**](#-faq) · [**Disclaimer**](#-disclaimer)
 
 [screenshots/hero.png]
+S:\Onedrive\Desktop\hero.png
 
 </div>
 
