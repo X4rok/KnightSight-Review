@@ -68,16 +68,16 @@ Most chess platforms cap how many full game reviews you can run per day. **Knigh
 ## 📸 Screenshots
 
 ### Game Review & Accuracy Breakdown
-[screenshots/review.png]
+<img width="1322" height="959" alt="review" src="https://github.com/user-attachments/assets/b20262f5-f89c-486c-b13d-540d4325f480" />
 
 ### Live Multi-PV Analysis & Color-Coded Arrows
-[screenshots/analysis.png]
+<img width="1321" height="957" alt="analysis" src="https://github.com/user-attachments/assets/b0e4cc1a-bc1c-4b0f-904e-f1c8938d6c09" />
 
 ### Import Game & Local History
-[screenshots/import.png]
+<img width="1314" height="953" alt="import" src="https://github.com/user-attachments/assets/b220f4bb-58d3-4ca2-af5e-971c7a15684b" />
 
 ### Stockfish 19 Engine Settings
-[screenshots/engine.png]
+<img width="1303" height="946" alt="engine" src="https://github.com/user-attachments/assets/b54a88d9-6771-4865-9168-31017827e664" />
 
 ---
 
