@@ -143,7 +143,7 @@ KnightSight is an independent educational and experimental project. It is **not 
 
 ## 🙏 Acknowledgements
 
-- **[Stockfish 19](https://stockfishchess.org/)** (`nmrugg/stockfish.js`) — Chess engine (GPL-3.0)
+- **[Stockfish 19](https://stockfishchess.org/)** — Chess engine (GPL-3.0)
 - **[lichess-org/lila](https://github.com/lichess-org/lila)** — Open-source piece assets and published `Win%` / `Accuracy%` formulas
 - **[chess.js](https://github.com/jhlywa/chess.js)** — Chess rules & move validation (BSD-2-Clause)
 - **[React](https://react.dev/)**, **[Vite](https://vite.dev/)**, **[Tailwind CSS](https://tailwindcss.com/)**, and **[Lucide Icons](https://lucide.dev/)**
