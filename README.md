@@ -7,8 +7,6 @@
 Review and analyze as many chess games as you want — fast, private, and powered directly in your browser by **Stockfish 19**.
 
 
-[[https://img.shields.io/badge/Engine-Stockfish_19_WASM-2b6cb0?style=for-the-badge]](https://stockfishchess.org/)
-[[https://img.shields.io/badge/Terms-Custom_Notice-6b7280?style=for-the-badge]](LICENSE)
 
 [**Live Website**](https://chessanalyzer-nine.vercel.app) ·  [**Screenshots**](#-screenshots) 
 
