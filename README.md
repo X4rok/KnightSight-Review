@@ -14,7 +14,9 @@ Analyze as many games as you want — fast, private, and powered directly in you
 
 </div>
 
-> **Disclaimer:** KnightSight is an independent personal project and is **not affiliated with, endorsed by, or sponsored by Chess.com or the Stockfish project**.
+## ⚠️ Disclaimer
+
+KnightSight is an independent educational and experimental project. It is **not official, affiliated with, endorsed by, sponsored by, or owned by Chess.com or the Stockfish project**. All rights to third-party game data, player names, avatars, images, trademarks, logos, and assets displayed in any preview or screenshot belong strictly to their respective owners.
 
 ---
 
