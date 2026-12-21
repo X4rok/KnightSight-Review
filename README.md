@@ -10,7 +10,7 @@ Review and analyze as many chess games as you want — fast, private, and powere
 [[https://img.shields.io/badge/Engine-Stockfish_19_WASM-2b6cb0?style=for-the-badge]](https://stockfishchess.org/)
 [[https://img.shields.io/badge/Terms-Custom_Notice-6b7280?style=for-the-badge]](LICENSE)
 
-[**Live Website**](https://chessanalyzer-nine.vercel.app) · [**Features**](#-feature-tour) · [**Screenshots**](#-screenshots) · [**Engine Settings**](#-stockfish-19-engine) · [**Privacy**](#-privacy) · [**FAQ**](#-faq) · [**Disclaimer**](#-disclaimer)
+[**Live Website**](https://chessanalyzer-nine.vercel.app) ·  [**Screenshots**](#-screenshots) 
 
 <img width="1313" height="954" alt="hero" src="https://github.com/user-attachments/assets/20ab7363-f090-4024-b842-ea31ef517e9b" />
 
