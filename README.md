@@ -4,7 +4,7 @@
 
 ### Unlimited Client-Side Chess Analysis & Game Review
 
-Official showcase & documentation repository for the KnightSight web app
+Official showcase & documentation repository for the KnightSight web app | 
 Review and analyze as many chess games as you want — fast, private, and powered directly in your browser by **Stockfish 19**.
 
 
