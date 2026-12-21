@@ -4,6 +4,7 @@
 
 ### Unlimited Client-Side Chess Analysis & Game Review
 
+Official showcase & documentation repository for the KnightSight web app
 Review and analyze as many chess games as you want — fast, private, and powered directly in your browser by **Stockfish 19**.
 
 
@@ -15,7 +16,7 @@ Review and analyze as many chess games as you want — fast, private, and powere
 
 </div>
 
-> **Disclaimer:**⚠️ 
+> **Disclaimer:**
 
 KnightSight is an independent educational and experimental project. It is **not official, affiliated with, endorsed by, sponsored by, or owned by Chess.com or the Stockfish project**. All rights to third-party game data, player names, avatars, images, trademarks, logos, and assets displayed in any preview or screenshot belong strictly to their respective owners.
 
@@ -151,4 +152,4 @@ KnightSight is an independent educational and experimental project. It is **not 
 
 ## 📄 Terms & License
 
-Please use KnightSight strictly through the official website (**[chessanalyzer-nine.vercel.app](https://chessanalyzer-nine.vercel.app)**). Commercial resale, unauthorized redistribution, or harmful use is not permitted. See [LICENSE](LICENSE) for full terms and third-party attribution notices.LICENSE) for details. Third-party engines and open-source assets used by the web app remain under their respective licenses (including GPL-3.0 for Stockfish).
+Please use KnightSight strictly through the official website (**[chessanalyzer-nine.vercel.app](https://chessanalyzer-nine.vercel.app)**). Commercial resale, unauthorized redistribution, or harmful use is not permitted. See [LICENSE](LICENSE) for full terms and third-party attribution for details. Third-party engines and open-source assets used by the web app remain under their respective licenses (including GPL-3.0 for Stockfish).
