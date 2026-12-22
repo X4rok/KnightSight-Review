@@ -9,7 +9,7 @@ Review and analyze as many chess games as you want — fast, private, and powere
 
 
 
-[**Live Website**](https://chessanalyzer-nine.vercel.app) ·  [**Screenshots**](#-screenshots) 
+[**Live Website**](https://knightsight.vercel.app/) ·  [**Screenshots**](#-screenshots) 
 
 <img width="1313" height="954" alt="hero" src="https://github.com/user-attachments/assets/20ab7363-f090-4024-b842-ea31ef517e9b" />
 
@@ -104,7 +104,7 @@ KnightSight ships with **Stockfish 19 Lite WASM** (~3.44 MB total) and supports 
 
 ## 🧭 How to Use
 
-1. Open the official site: [**chessanalyzer-nine.vercel.app**](https://chessanalyzer-nine.vercel.app)
+1. Open the official site: [**https://knightsight.vercel.app/**](https://knightsight.vercel.app/)
 2. Click the **Import** icon in the left sidebar.
 3. Paste a **PGN**, upload a `.pgn` file, paste a **FEN**, or fetch a game from the public Chess.com API.
 4. Switch between **Review**, **Coach**, and **Analysis** to inspect every move.
@@ -152,4 +152,4 @@ KnightSight is an independent educational and experimental project. It is **not 
 
 ## 📄 Terms & License
 
-Please use KnightSight strictly through the official website (**[chessanalyzer-nine.vercel.app](https://chessanalyzer-nine.vercel.app)**). Commercial resale, unauthorized redistribution, or harmful use is not permitted. See [LICENSE](LICENSE) for full terms and third-party attribution for details. Third-party engines and open-source assets used by the web app remain under their respective licenses (including GPL-3.0 for Stockfish).
+Please use KnightSight strictly through the official website (**[https://knightsight.vercel.app/](https://knightsight.vercel.app/)**). Commercial resale, unauthorized redistribution, or harmful use is not permitted. See [LICENSE](LICENSE) for full terms and third-party attribution for details. Third-party engines and open-source assets used by the web app remain under their respective licenses (including GPL-3.0 for Stockfish).
